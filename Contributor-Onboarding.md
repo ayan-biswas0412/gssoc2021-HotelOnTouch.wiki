@@ -52,4 +52,4 @@ Tell things as you see them. Be polite, but don't sugar coat it.
 You don't have to apologize everytime you make a mistake; but
 avoid repeating it again ;-)
 
-### We are ready to hear from you for any suggestions will help us, Please feel free to open a issue
+### We are ready to hear from you for any suggestions will help us, Please feel free to open a [issue](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/issues)
