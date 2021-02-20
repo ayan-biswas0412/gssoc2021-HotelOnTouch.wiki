@@ -14,9 +14,6 @@ A clear and concise description of the domains in which you have worked on (just
 * ReactJS
 ..etc
 
-**Describe your hour commitment per day to this project(optional)**
-A clear and concise description of any alternative solutions or features you've considered.
-
 **Your Social Links such that we can connect with you**
 Add as many as you can
 
@@ -35,9 +32,6 @@ A clear and concise description of the domains in which you have worked on (just
 * javascript
 * ReactJS
 ..etc
-
-**Describe your hour commitment per day to this project(optional)**
-A clear and concise description of any alternative solutions or features you've considered.
 
 **Your Social Links such that we can connect with you**
 Add as many as you can
