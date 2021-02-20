@@ -65,6 +65,31 @@ To get the frontend running locally:
  * Clone this repository
  * `yarn` to install all required dependencies
  * `yarn start` to start the local server
+
+### Working on an Issue
+Now that you have setup the project, you need to search for anything to work on which interests you. Have a look at the [Issues](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/issues) whichever interests you. 
+- Once you find an **unassigned** issue that you wish to solve, comment below the issue asking whether you should work on it or not.
+- Wait for a Mentor/Admin to assign it to you and start working on it.
+
+### Making a Pull Request
+After working on an issue, adding relevant documentation and tests, you need to push your changes to your forked repository and make a pull request. You should always push your changes in a different branch (not master).
+```
+git checkout -b <new-branch-name>
+```
+Make the relevant changes and then commit with a proper message:
+```
+git add -a
+git commit -m "<your-commit-message-here>"
+```
+Now push the changes:
+```
+git push origin <new-branch-name>
+```
+Now in the GitHub repo click on New Pull Request
+
+**Note:** _For more detailed understanding visit [this page](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/overview)._
+
+**Congratulations!** You have contributed to HotelOnTouch successfully.
  
  
  ## Prerequisites
