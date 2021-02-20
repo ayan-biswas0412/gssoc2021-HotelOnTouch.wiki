@@ -8,4 +8,5 @@
     * [Maintainer Guidelines](Maintainer-Guidelines)
 * Local Setup
     * [Setup React App](Setup-React-App)
+    * [Setup React Native App](Setup-React-Native-App)
     
