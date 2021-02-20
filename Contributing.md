@@ -2,14 +2,7 @@
 
 If you are first time visiting this repo please Read this document carefully and please complete the [Onboarding Process](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributor-Onboarding) and if you want to start working please comment on the issue first and setup the project locally and read the [Commit Message Styling guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Commit-Message-Styling-Guide) and if you are a maintainer please Read [Maintainer Guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Maintainer-Guidelines)
 
-## Setup and run React App
-
-### We Currently have the following modules which are using ReactJs
-
-1. hotel-admin-frontend
-2. hotel-restraunt-frontend
-
-To setup the above modules locally follow the instructions:
+#### To start contributing follow the instructions properly
 
 ### Fork the repository
 
@@ -34,6 +27,8 @@ _**Note**_: *For this you need to install git on your machine. You can download 
 * Now after you cloned the repository, get into the gssoc2021-HotelOnTouch directory by -
 
    `cd gssoc2021-HotelOnTouch`
+
+* Refer to the ```Local Setup``` section of this wiki to setup the various modules properly
 
 #### Remote
 
