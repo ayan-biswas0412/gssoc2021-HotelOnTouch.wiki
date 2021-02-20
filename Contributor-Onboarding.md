@@ -14,7 +14,7 @@ A clear and concise description of the domains in which you have worked on (just
 * ReactJS
 ..etc
 
-**Your Social Links such that we can connect with you**
+**Your Social Links such that we can connect with you (Optional)**
 Add as many as you can
 
 * [Website](www.sample.com)
@@ -33,7 +33,7 @@ A clear and concise description of the domains in which you have worked on (just
 * ReactJS
 ..etc
 
-**Your Social Links such that we can connect with you**
+**Your Social Links such that we can connect with you (Optional)**
 Add as many as you can
 
 * [Website](www.sample.com)
