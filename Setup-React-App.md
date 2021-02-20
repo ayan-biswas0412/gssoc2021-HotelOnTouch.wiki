@@ -23,3 +23,11 @@ To get the frontend running locally:
  * `yarn` to install all required dependencies
  * `yarn start` to start the local server
 
+## Prerequisites
+ 
+ **Javascript** - We are using technologies such as javascript , HTML , CSS for our development.
+ 
+ **ReactJs** - For the hotel end apps
+ 
+ **React-Native** - For the customer facing mobile app.
+
