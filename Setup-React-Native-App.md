@@ -12,6 +12,10 @@ Follow the intstructions given in [Contributing Guide](Contributing) to fork and
 
  e.g. `cd customerfrontend`
 
+### Setup React Native in your Local Machiner
+
+Follow the [official documentation](https://reactnative.dev/docs/environment-setup) to setup your local environment to work in React Native
+
 ### Run app
 
 Download the latest stable version of NodeJs [here](https://nodejs.org/en/download/) and install it. Install `yarn`. Run `node --version` and `yarn --version` to verify successful installation.
