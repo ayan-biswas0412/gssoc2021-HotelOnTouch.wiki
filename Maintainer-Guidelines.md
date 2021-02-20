@@ -12,4 +12,4 @@ Make sure contributors are respecting the Contribution Guidelines. If they don't
 
 - Minimum 2 approvals are needed to get a PR merged
 - Select **Squash and Merge**.
-- Edit commit if necessary to follow our [Commit Message style guide](https://github.com/anitab-org/open-source-programs-web/wiki/Commit-Message-Style-Guide) and leave the PR id in the message.
+- Edit commit if necessary to follow our [Commit Message style guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Commit-Message-Styling-Guide) and leave the PR id in the message.
