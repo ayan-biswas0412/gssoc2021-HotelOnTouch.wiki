@@ -77,12 +77,3 @@ Now in the GitHub repo click on New Pull Request
 **Note:** _For more detailed understanding visit [this page](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/overview)._
 
 **Congratulations!** You have contributed to HotelOnTouch successfully.
- 
-
-## Prerequisites
- 
- **Javascript** - We are using technologies such as javascript , HTML , CSS for our development.
- 
- **ReactJs** - For the hotel end apps
- 
- **React-Native** - For the customer facing mobile app.
