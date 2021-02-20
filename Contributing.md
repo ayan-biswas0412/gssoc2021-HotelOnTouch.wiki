@@ -30,14 +30,10 @@ _**Note**_: *For this you need to install git on your machine. You can download 
  * If you haven't forked the project, run the following command -
 
    `git clone https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch`
-   
- * Now after you cloned the repository, get into the anitab-org.github.io directory by -
+
+* Now after you cloned the repository, get into the gssoc2021-HotelOnTouch directory by -
 
    `cd gssoc2021-HotelOnTouch`
-
-* Now navigate to your desired react project -
-
- e.g. `cd hotel-admin-frontend`
 
 #### Remote
 
@@ -56,16 +52,6 @@ origin https://github.com/YOUR_GITHUB_USER_NAME/gssoc2021-HotelOnTouch (push)
 upstream https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch (fetch)
 upstream https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch (push)
 ```
-
-### Run app
-
-Download the latest stable version of NodeJs [here](https://nodejs.org/en/download/) and install it. Install `yarn`. Run `node --version` and `yarn --version` to verify successful installation.
-
-To get the frontend running locally:
-
- * Clone this repository
- * `yarn` to install all required dependencies
- * `yarn start` to start the local server
 
 ### Working on an Issue
 Now that you have setup the project, you need to search for anything to work on which interests you. Have a look at the [Issues](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/issues) whichever interests you. 
