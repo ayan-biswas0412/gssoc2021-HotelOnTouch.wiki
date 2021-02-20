@@ -6,4 +6,6 @@
     * [Contributing Guide](Contributing)
     * [Commit Message Style Guide](Commit-Message-Styling-Guide)
     * [Maintainer Guidelines](Maintainer-Guidelines)
+* Local Setup
+    * [Setup React App](Setup-React-App)
     
