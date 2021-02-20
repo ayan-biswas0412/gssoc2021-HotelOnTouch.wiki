@@ -49,12 +49,11 @@ You can check that the previous command worked by running `git remote -v`. You s
 
 ```
 $ git remote -v
-origin  https://github.com/YOUR_GITHUB_USER_NAME/gssoc2021-HotelOnTouch (fetch)
-origin  https://github.com/YOUR_GITHUB_USER_NAME/gssoc2021-HotelOnTouch (push)
-upstream        https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch (fetch)
-upstream        https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch (push)
+origin https://github.com/YOUR_GITHUB_USER_NAME/gssoc2021-HotelOnTouch (fetch)
+origin https://github.com/YOUR_GITHUB_USER_NAME/gssoc2021-HotelOnTouch (push)
+upstream https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch (fetch)
+upstream https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch (push)
 ```
-
 
 ### Run app
 
@@ -91,8 +90,8 @@ Now in the GitHub repo click on New Pull Request
 
 **Congratulations!** You have contributed to HotelOnTouch successfully.
  
- 
- ## Prerequisites
+
+## Prerequisites
  
  **Javascript** - We are using technologies such as javascript , HTML , CSS for our development.
  
