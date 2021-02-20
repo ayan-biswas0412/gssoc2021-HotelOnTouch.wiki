@@ -18,6 +18,6 @@ Please read our [Contributing Guidelines](https://github.com/ayan-biswas0412/gss
 > This project is accepting contributions under [GirlScript Summer of Code 2021](https://gssoc.girlscript.tech) - three months long Open Source program conducted by [GirlScript Foundation](https://gssoc.girlscript.tech).
 
 [![GSSoC](https://raw.githubusercontent.com/GirlScriptSummerOfCode/MentorshipProgram/master/GSsoc%20Type%20Logo%20Black.png)](https://gssoc.girlscript.tech)
-Find this project [here](https://gssoc.girlscript.tech/projects.html)
+More information available [here](GSSoC2021)
 
 
