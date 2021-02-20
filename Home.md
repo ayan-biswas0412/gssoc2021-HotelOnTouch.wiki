@@ -10,7 +10,7 @@ This project aims to give a hands on experience to the beginners a hand on exper
 
 **This project is under active development**
 
-Please read our [Contributing Guidelines](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributing), [Code of Conduct](CODE_OF_CONDUCT) thoroughly.If you are visiting this repo first time and you want to contribuite to this repo as a participant or a mentor please complete the [Onboarding Process](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributor-Onboarding)
+Please read our [Contributing Guidelines](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributing), [Code of Conduct](CODE_OF_CONDUCT) thoroughly.If you are visiting this repo first time and you want to contribuite to this repo as a participant please complete the [Onboarding Process](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributor-Onboarding) and if you are a mentor please have a look at [Maintainer Guideline](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Maintainer-Guidelines)
 
 
 ### We are now part of Girlscript Summer of Code 2021
