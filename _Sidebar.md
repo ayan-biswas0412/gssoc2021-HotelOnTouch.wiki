@@ -5,4 +5,5 @@
     * [Contributing Guide](Contributing)
     * [Commit Message Style Guide](Commit-Message-Styling-Guide)
     * [Contributors Onboarding](Contributor-Onboarding)
+    * [Maintainer Guidelines](Maintainer-Guidelines)
     
