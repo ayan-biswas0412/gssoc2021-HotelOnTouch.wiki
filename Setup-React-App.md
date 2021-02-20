@@ -2,8 +2,9 @@
 
 ### We Currently have the following modules which are using ReactJs
 
-1. hotel-admin-frontend
-2. hotel-restraunt-frontend
+1. ```hotel-admin-frontend``` (This is for the Hotel Admin Desk)
+2. ```hotel-restraunt-frontend``` (This is for the Hotel Restaurant End Web App)
+3. ```hotelontouch``` (This is our main landing Page)
 
 To setup the above modules locally follow the instructions given below:
 
