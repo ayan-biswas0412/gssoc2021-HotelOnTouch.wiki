@@ -4,3 +4,5 @@
 
 [![GSSoC](https://raw.githubusercontent.com/GirlScriptSummerOfCode/MentorshipProgram/master/GSsoc%20Type%20Logo%20Black.png)](https://gssoc.girlscript.tech)
 Find this project [here](https://gssoc.girlscript.tech/projects.html)
+
+> 🥳 Please follow the community guidelines while contributing and please note that if you are a participant selected under GSSoc 2021, then all of your contributions from March 1, 2021 to the end of GSSoc 2021 will be counted as valid contribution towards GSSoc 2021.🥳
