@@ -1,6 +1,6 @@
 # Contributing Guide
 
-If you are first time visiting this repo please Read this document carefully and please complete the [Onboarding Process](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributor-Onboarding) and if you want to start working please comment on the issue first and setup the project locally and read the [Commit Message Styling guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Commit-Message-Styling-Guide) and if you are a maintainer please Read [Maintainer Guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Maintainer-Guidelines)
+If you are first time visiting this repo please Read this document carefully and please complete the [Onboarding Process](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributor-Onboarding) and if you want to start working please comment on the issue firsth and wait to be get assigned and setup the project locally and read the [Commit Message Styling guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Commit-Message-Styling-Guide) and if you are a maintainer please Read [Maintainer Guide](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Maintainer-Guidelines)
 
 #### To start contributing follow the instructions properly
 
