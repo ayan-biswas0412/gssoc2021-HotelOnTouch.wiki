@@ -9,6 +9,7 @@ Make sure contributors are respecting the Contribution Guidelines. If they don't
 - If you can, let them know why your change request makes sense.
 - (nice to have) If you have time, thank them for contributing to the project.
 - **Make sure that, if the PR changes actual code, to properly test it or wait for someone to confirm the behavior**
+- **If any PR is opened by you for any reason please label it as ```maintainer``` and wait for 2 reviews and don't forget to mention @ayan-bioswas0412 in the comment**
 
 
 ## Merging PRs
