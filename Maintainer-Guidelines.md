@@ -2,11 +2,14 @@
 Make sure contributors are respecting the Contribution Guidelines. If they don't let them know about it: what is missing, what was disrespected?
 
 ## Code Review
+- If you are first reviewer of any PR please leave your review message and if anything work needed from the developer please describe that properly and label it as ```PR:Work Needed``` and if it is fine just approve the request
+- If you are the second reviewer of any PR then if the PR is fine and ready to be merged please give a label ```PR:Approved```
 - When possible get a second opinion before merging.
 - Make sure the PR has a link to the issue.
 - If you can, let them know why your change request makes sense.
 - (nice to have) If you have time, thank them for contributing to the project.
 - **Make sure that, if the PR changes actual code, to properly test it or wait for someone to confirm the behavior**
+
 
 ## Merging PRs
 
