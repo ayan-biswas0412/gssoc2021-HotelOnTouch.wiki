@@ -13,7 +13,7 @@ Find this project [here](https://gssoc.girlscript.tech/projects.html)
 
 1. Please comment on issues before start working and wait till you assigned.
 2. You can find some good [Beginner issue here](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/issues?q=is%3Aopen+is%3Aissue+label%3ABeginner)
-3. When you settled your mind to contribute to this repo please Setup local development environment, [Here are the Steps](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributing)
+3. When you settled your mind to contribute to this repo please Setup local development environment, [Here are the Steps .](https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributing)
 
 If you stuck at any point please get in touch with mentors they will assist you throughout the program
 
