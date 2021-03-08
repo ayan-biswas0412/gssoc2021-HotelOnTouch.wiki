@@ -2,7 +2,7 @@
 Make sure contributors are respecting the Contribution Guidelines. If they don't let them know about it: what is missing, what was disrespected?
 
 ## Setup the project locally
-You can get the detailed process for setting the project locally [here](/Contributing)
+You can get the detailed process for setting the project locally [here]( https://github.com/ayan-biswas0412/gssoc2021-HotelOnTouch/wiki/Contributing) please follow them and setup the project locally
 
 ## Code Review
 - If you are first reviewer of any PR please leave your review message and if anything work needed from the developer please describe that properly and label it as ```PR:Work Needed``` and if it is fine just approve the request
