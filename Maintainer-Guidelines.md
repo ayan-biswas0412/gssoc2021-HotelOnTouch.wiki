@@ -13,6 +13,10 @@ You can get the detailed process for setting the project locally [here]( https:/
 - **Make sure that, if the PR changes actual code, to properly test it or wait for someone to confirm the behavior**
 - **If any PR is opened by you for any reason please label it as ```maintainer``` and wait for 2 reviews and don't forget to mention @ayan-bioswas0412 in the comment if any fatal thing happens**
 
+## Opening new issues
+- If you are opening new issues please strictly follow the issue templates for various needs , if you find that there is a continuous need for another type of template then please raise that issue also
+- Label the issues properly there is three difficulty levels please mark them appropriately
+- If the issue is a part of any open source programme please label that also
 
 ## Merging PRs (Do this by every Sunday 00:00 hrs)
 
