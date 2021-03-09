@@ -24,4 +24,4 @@ If you stuck at any point please get in touch with mentors they will assist you 
 | GitHub Usernames                                      | Domain                     |
 | ----------------------------------------------------- | -------------------------- |
 | [@JanviMahajan14](https://github.com/JanviMahajan14)  | Full Stack                 |
-| [@Jsahilit](https://github.com/sahilit)               | Full Stack                 |
+| [@sahilit](https://github.com/sahilit)                | Full Stack                 |
